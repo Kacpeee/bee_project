@@ -1,0 +1,3 @@
+# Konce linii: repozytorium trzyma LF, Windows dostaje CRLF przy pobraniu.
+* text=auto
+*.png binary

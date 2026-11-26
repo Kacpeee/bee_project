@@ -1,0 +1,64 @@
+{
+ "zrodlo": "COBORU, Wyniki Porejestrowych Doswiadczen Odmianowych, rzepak ozimy, woj. lubelskie; tabela 'Wyniki ogolne doswiadczen', wiersz 'Termin kwitnienia'",
+ "jednostka": "dzien roku (rok nieprzestepny)",
+ "uwaga": "obserwacja polowa, cztery stacje doswiadczalne. Czesc wpisow w raportach zawiera bledy zapisu - patrz pole 'podejrzane'.",
+ "podejrzane": {
+  "2019": "dwie rozlaczne grupy dat (26 IV i 26 V) - sezon pominiety",
+  "2021": "SHR Ulhowek 15 IV odstaje o miesiac od pozostalych stacji",
+  "2022": "jeden wpis zapisany jako 12-09, poza sezonem",
+  "2018": "daty wypadaja w szczycie krzywej NDYI, nie na zboczu; suma ciepla zblizona do 2024, gdzie pole podaje 14 IV"
+ },
+ "zrodla_pdf": {
+  "2018": "https://coboru.gov.pl/PlikiWynikow/48_2018_WPDO_7_RZPO.pdf",
+  "2019": "https://coboru.gov.pl/PlikiWynikow/48_2019_WPDO_7_RZPO.pdf",
+  "2021": "https://coboru.gov.pl/PlikiWynikow/48_2021_WPDO_9_RZPO.pdf",
+  "2022": "https://coboru.gov.pl/PlikiWynikow/48_2022_WPDO_9_RZPO.pdf",
+  "2023": "https://coboru.gov.pl/PlikiWynikow/48_2023_WPDO_10_RZPO.pdf",
+  "2025": "https://coboru.gov.pl/PlikiWynikow/48_2025_WPDO_7_RZPO.pdf",
+  "2024": "https://coboru.gov.pl/PlikiWynikow/48_2024_WPDO_5_RZPO.pdf"
+ },
+ "lata": {
+  "2018": {
+   "SDOO Cicibór Duży": 124,
+   "ZDOO Bezek": 129,
+   "SHR Palikije": 130,
+   "SHR Ulhówek": 125
+  },
+  "2019": {
+   "SDOO Cicibór Duży": 116,
+   "ZDOO Bezek": 115,
+   "SHR Palikije": 143,
+   "SHR Ulhówek": 146
+  },
+  "2021": {
+   "SDOO Cicibór Duży": 131,
+   "ZDOO Bezek": 134,
+   "SHR Palikije": 134,
+   "SHR Ulhówek": 105
+  },
+  "2022": {
+   "SDOO Cicibór Duży": 129,
+   "ZDOO Bezek": null,
+   "SHR Palikije": 129,
+   "SHR Ulhówek": 124
+  },
+  "2023": {
+   "SDOO Cicibór Duży": 118,
+   "ZDOO Bezek": 120,
+   "SHR Palikije": 122,
+   "SHR Ulhówek": 125
+  },
+  "2024": {
+   "SDOO Cicibór Duży": 105,
+   "ZDOO Bezek": 104,
+   "SHR Palikije": 106,
+   "SHR Ulhówek": 104
+  },
+  "2025": {
+   "SDOO Cicibór Duży": 114,
+   "ZDOO Bezek": 117,
+   "SHR Palikije": 117,
+   "SHR Ulhówek": 110
+  }
+ }
+}

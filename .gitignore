@@ -1,0 +1,16 @@
+# dane wejsciowe (deklaracje ARiMR, IMGW, podklad OSM) - ok. 2 GB
+dane/
+
+# pliki posrednie tworzone przez skrypty (krzywe NDYI, pogoda) - odtwarzalne
+wyniki/cache/*
+!wyniki/cache/.gitkeep
+
+# eksport do Worda i rysunki z tytulami - duplikaty notebooki/rysunki_do_pracy
+notebooki/do_worda.json
+notebooki/rysunki/
+
+# srodowisko
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ee_projekt
